@@ -1,4 +1,7 @@
 package com.example.GerenciamentoFornecedores.Repositories;
 
-public interface FornecedoresRepositorie {
+import com.example.GerenciamentoFornecedores.Models.FornecedoresModel;
+import org.springframework.data.jpa.repository.JpaRepository;
+
+public interface FornecedoresRepositorie extends JpaRepository<FornecedoresModel,Long> {
 }
